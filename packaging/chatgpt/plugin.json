@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mstack-engineering",
+  "version": "1.0.0",
+  "description": "Engineering and productivity workflows from the mstack skills fork, adapted for ChatGPT Chat, Work, and Codex.",
+  "author": { "name": "darrelldahlberg-aicode" },
+  "homepage": "https://github.com/darrelldahlberg-aicode/mstack-skills-d",
+  "repository": "https://github.com/darrelldahlberg-aicode/mstack-skills-d",
+  "license": "MIT",
+  "keywords": ["engineering", "productivity", "planning", "debugging", "tdd", "code-review"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "mstack Engineering",
+        "shortDescription": "Engineering workflows",
+        "longDescription": "27 engineering and productivity skills for planning, specifications, tickets, debugging, TDD, reviews, and handoffs. Select workflows from ordinary language. Uses available repository, file, execution, and GitHub capabilities; provides clearly labelled drafts when execution tools are unavailable. Adapted from Matt Pocock's MIT-licensed skills through the darrelldahlberg-aicode mstack fork. No server, production deployment, or automatic project setup is included.",
+        "developerName": "darrelldahlberg-aicode",
+        "category": "Developer Tools",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Help me clarify this idea and choose the next useful step.",
+          "Turn our discussion into a specification and a set of tickets.",
+          "Help me diagnose this bug or review these changes."
+        ]
+      }
+    }
+  }
+}

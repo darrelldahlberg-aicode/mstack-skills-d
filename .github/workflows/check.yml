@@ -26,3 +26,6 @@ jobs:
 
       - name: Check frontmatter
         run: npm run check-frontmatter
+
+      - name: Validate portable ChatGPT plugin
+        run: node scripts/build-chatgpt-plugin.mjs
